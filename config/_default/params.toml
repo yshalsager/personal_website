@@ -62,6 +62,7 @@ youtube = "UCr6WUYZ1ErKbXwnCL_oxSCw"
 rss = true
 
 [hb.blog.sidebar.posts]
+sections = ["posts"]
 recent_count = 10
 featured_count = 10
 

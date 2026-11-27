@@ -1,0 +1,24 @@
+{{- define "title" }}
+  {{- /* override: keep archives to blog posts only (projects/pages have no meaningful date) */}}
+  {{- $pages := sort (where site.RegularPages "Section" "in" site.Params.hb.blog.home.main_sections) "Date" "desc" }}
+  {{- $path := replace .Permalink site.Home.Permalink "" }}
+  {{- $paths := split $path "/" }}
+  {{- $year := default "" (index $paths 1) }}
+  {{- $month := default "" (index $paths 2) }}
+  {{- if $month }}
+    {{- $date := printf "%s-%s" $year $month }}
+    {{- $group := where ($pages.GroupByDate "2006-01") "Key" $date }}
+    {{- $pages = index $group 0 }}
+  {{- else if $year }}
+    {{- $group := where ($pages.GroupByDate "2006") "Key" $year }}
+    {{- $pages = index $group 0 }}
+  {{- end }}
+  {{- $paginate := default 30 .Site.Params.hb.blog.archives.paginate }}
+  {{- $paginator := .Paginate $pages $paginate }}
+  {{- .Store.Set "paginated" true }}
+  {{ partial "base/title" . }}
+{{- end -}}
+
+{{- define "main" }}
+  {{ partial "hb/modules/blog/archives/list" . }}
+{{- end -}}
