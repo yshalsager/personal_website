@@ -4,7 +4,7 @@ description = "اختصارات للشاشة الرئيسية وودجات وأ�
 date = "2026-03-08"
 group = "android"
 weight = 30
-tags = ["Android", "Kotlin"]
+tags = ["مشاريعي", "أندرويد", "كوتلن"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/ShizukuShortcuts"]
 +++
 

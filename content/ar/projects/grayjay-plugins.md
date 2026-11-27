@@ -4,7 +4,7 @@ description = "إضافات لتطبيق Grayjay للتلاوات القرآني
 date = "2026-05-27"
 group = "islamic"
 weight = 160
-tags = ["JavaScript", "Quran"]
+tags = ["مشاريعي", "جافاسكريبت", "القرآن الكريم"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/grayjay-plugins"]
 +++
 

@@ -4,7 +4,7 @@ description = "أداة ذاتية الاستضافة لإنشاء وتشغيل 
 date = "2023-10-30"
 group = "telegram"
 weight = 40
-tags = ["Python", "Django", "Svelte", "Telegram"]
+tags = ["مشاريعي", "بايثون", "جانغو", "سفيلت", "تيليجرام"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/telegram-feedback-bot"]
 +++
 

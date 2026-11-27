@@ -4,7 +4,7 @@ description = "تطبيق أندرويد لتنفيذ إجراءات الطوا�
 date = "2026-04-12"
 group = "android"
 weight = 145
-tags = ["Android", "Kotlin"]
+tags = ["مشاريعي", "أندرويد", "كوتلن"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/Mafza"]
 +++
 

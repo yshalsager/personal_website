@@ -4,7 +4,7 @@ description = "قالب عربي من اليمين لليسار لمحرر Typor
 date = "2026-05-24"
 group = "tools"
 weight = 165
-tags = ["CSS", "Typora", "Arabic"]
+tags = ["مشاريعي", "سي إس إس", "تايبورا", "اللغة العربية"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/israa-typora-theme"]
 +++
 

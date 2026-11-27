@@ -40,6 +40,8 @@
                   {{- with .GetTerms "tags" }}
                     <div class="mt-1">
                       {{- range . }}
+                        {{- /* skip the tag that just repeats the page title (e.g. مشاريعي on every row) */}}
+                        {{- if eq .LinkTitle $.Title }}{{ continue }}{{ end }}
                         <a class="badge text-bg-light border fw-normal text-decoration-none me-1" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
                       {{- end }}
                     </div>

@@ -4,7 +4,7 @@ description = "ابحث في فهارس المكتبات العربية في م�
 date = "2026-08-29"
 group = "books"
 weight = 5
-tags = ["Python", "Django", "Svelte", "Books"]
+tags = ["مشاريعي", "بايثون", "جانغو", "سفيلت", "الكتب"]
 images = ["https://eg.riwaqalkutub.com/static/og.png"]
 +++
 

@@ -4,7 +4,7 @@ description = "تطبيق ويب لإرسال أو جدولة الرسائل م�
 date = "2022-12-27"
 group = "telegram"
 weight = 90
-tags = ["Svelte", "Telegram"]
+tags = ["مشاريعي", "سفيلت", "تيليجرام"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/telegram-scheduler"]
 +++
 

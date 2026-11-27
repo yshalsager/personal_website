@@ -4,7 +4,7 @@ description = "متتبعات آلية لقوائم أجهزة أندرويد و
 date = "2018-04-17"
 group = "earlier"
 weight = 220
-tags = ["Python", "Android"]
+tags = ["مشاريعي", "بايثون", "أندرويد"]
 images = ["https://opengraph.githubassets.com/1/androidtrackers/certified-android-devices"]
 +++
 

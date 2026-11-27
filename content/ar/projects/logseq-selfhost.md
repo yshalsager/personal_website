@@ -4,7 +4,7 @@ description = "صور Docker لاستضافة خادم مزامنة Logseq وا�
 date = "2026-04-13"
 group = "tools"
 weight = 20
-tags = ["Docker", "Logseq"]
+tags = ["مشاريعي", "دوكر", "لوجسيك"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/logseq-selfhost"]
 +++
 

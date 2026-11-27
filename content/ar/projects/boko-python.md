@@ -4,7 +4,7 @@ description = "ربط بلغة بايثون لمحوّل الكتب الإلكت
 date = "2026-11-05"
 group = "books"
 weight = 155
-tags = ["Python", "Rust", "Ebooks"]
+tags = ["مشاريعي", "بايثون", "رست", "الكتب الإلكترونية"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/boko-python"]
 +++
 

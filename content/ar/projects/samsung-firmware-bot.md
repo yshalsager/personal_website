@@ -4,7 +4,7 @@ description = "بوت تيليجرام يتحقق من تحديثات هواتف
 date = "2020-02-24"
 group = "earlier"
 weight = 230
-tags = ["Python", "Telegram", "Android"]
+tags = ["مشاريعي", "بايثون", "تيليجرام", "أندرويد"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/samsung-firmware-bot"]
 +++
 

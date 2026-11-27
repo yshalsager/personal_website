@@ -4,7 +4,7 @@ description = "تطبيق مكتبي وواجهة ويب ذاتية الاستض
 date = "2025-01-20"
 group = "books"
 weight = 60
-tags = ["Python", "Svelte", "Tauri"]
+tags = ["مشاريعي", "بايثون", "سفيلت", "تاوري"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/mini-baheth"]
 +++
 

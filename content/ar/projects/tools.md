@@ -4,7 +4,7 @@ description = "أدوات صغيرة من صفحة واحدة بـ HTML وجاف
 date = "2026-02-10"
 group = "tools"
 weight = 137
-tags = ["HTML", "JavaScript", "AI"]
+tags = ["مشاريعي", "إتش تي إم إل", "جافاسكريبت", "الذكاء الاصطناعي"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/tools"]
 +++
 

@@ -4,7 +4,7 @@ description = "خادم MCP يتيح لتطبيقات النماذج اللغو�
 date = "2025-09-26"
 group = "tools"
 weight = 70
-tags = ["Python", "MCP", "AI"]
+tags = ["مشاريعي", "بايثون", "بروتوكول سياق النموذج", "الذكاء الاصطناعي"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/mcp-4get"]
 +++
 

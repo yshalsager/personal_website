@@ -4,7 +4,7 @@ description = "دعم النصوص ثنائية الاتجاه وتخطيط ال
 date = "2026-04-25"
 group = "tools"
 weight = 150
-tags = ["TypeScript", "Logseq", "Arabic"]
+tags = ["مشاريعي", "تايب سكريبت", "لوجسيك", "اللغة العربية"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/logseq-plugin-bidi"]
 +++
 

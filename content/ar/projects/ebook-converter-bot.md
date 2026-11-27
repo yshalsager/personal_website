@@ -4,7 +4,7 @@ description = "بوت على تيليجرام يحوّل الكتب الإلكت
 date = "2021-08-25"
 group = "books"
 weight = 10
-tags = ["Python", "Telegram", "Calibre"]
+tags = ["مشاريعي", "بايثون", "تيليجرام", "كاليبر"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/ebook-converter-bot"]
 +++
 

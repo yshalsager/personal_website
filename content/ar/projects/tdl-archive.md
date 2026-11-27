@@ -4,7 +4,7 @@ description = "إضافة لأداة tdl تزامن رسائل تيليجرام 
 date = "2026-07-29"
 group = "telegram"
 weight = 140
-tags = ["Go", "Telegram"]
+tags = ["مشاريعي", "لغة جو", "تيليجرام"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/tdl-archive"]
 +++
 

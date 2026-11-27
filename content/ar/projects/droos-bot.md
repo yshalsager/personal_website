@@ -4,7 +4,7 @@ description = "بوت تيليجرام لعرض الدروس والسلاسل ا
 date = "2022-02-11"
 group = "telegram"
 weight = 80
-tags = ["Python", "Telegram"]
+tags = ["مشاريعي", "بايثون", "تيليجرام"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/droos_bot"]
 +++
 

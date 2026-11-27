@@ -4,7 +4,7 @@ description = "أشهر مشاريعي: حزم البرامج الثابتة و�
 date = "2018-01-18"
 group = "earlier"
 weight = 210
-tags = ["Python", "Android", "Xiaomi"]
+tags = ["مشاريعي", "بايثون", "أندرويد", "شاومي"]
 images = ["https://opengraph.githubassets.com/1/XiaomiFirmwareUpdater/miui-updates-tracker"]
 +++
 

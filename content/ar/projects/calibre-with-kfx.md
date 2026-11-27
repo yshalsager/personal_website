@@ -4,7 +4,7 @@ description = "صورة Docker لتحويل الكتب الإلكترونية ب
 date = "2023-07-03"
 group = "books"
 weight = 50
-tags = ["Docker", "Calibre"]
+tags = ["مشاريعي", "دوكر", "كاليبر"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/calibre-with-kfx"]
 +++
 

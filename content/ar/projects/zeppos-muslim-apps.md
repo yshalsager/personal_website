@@ -4,7 +4,7 @@ description = "تطبيقات عربية وإنجليزية تعمل دون إن
 date = "2026-11-12"
 group = "islamic"
 weight = 110
-tags = ["Zepp OS", "JavaScript"]
+tags = ["مشاريعي", "زيب أو إس", "جافاسكريبت"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/zeppos-muslim-apps"]
 +++
 

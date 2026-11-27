@@ -4,7 +4,7 @@ description = "بوت تيليجرام متعدد اللغات والوظائف 
 date = "2024-07-13"
 group = "telegram"
 weight = 100
-tags = ["Python", "Telegram"]
+tags = ["مشاريعي", "بايثون", "تيليجرام"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/telegram-utils-bot"]
 +++
 

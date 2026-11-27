@@ -4,7 +4,7 @@ description = "مواقيت الصلاة وأوقات النهي وأجزاء ا
 date = "2026-02-10"
 group = "islamic"
 weight = 130
-tags = ["Android", "Kotlin"]
+tags = ["مشاريعي", "أندرويد", "كوتلن"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/SuntimesPrayerTimesAddon"]
 +++
 

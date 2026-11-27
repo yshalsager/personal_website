@@ -4,7 +4,7 @@ description = "يوتيوب على هاتفك بدون موسيقى: نسخة م
 date = "2026-11-23"
 group = "android"
 weight = 25
-tags = ["Android", "Kotlin", "AI"]
+tags = ["مشاريعي", "أندرويد", "كوتلن", "الذكاء الاصطناعي"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/newtube-musicless"]
 +++
 

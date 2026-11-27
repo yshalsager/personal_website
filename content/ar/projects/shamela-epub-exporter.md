@@ -4,7 +4,7 @@ description = "إضافة للمتصفح وتطبيق مكتبي لتصدير ك
 date = "2025-12-30"
 group = "earlier"
 weight = 200
-tags = ["TypeScript", "Svelte", "Ebooks"]
+tags = ["مشاريعي", "تايب سكريبت", "سفيلت", "الكتب الإلكترونية"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/shamela-epub-exporter"]
 +++
 

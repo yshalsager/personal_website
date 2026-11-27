@@ -4,7 +4,7 @@ description = "حديقتي الرقمية العامة، حيث أشارك مل
 date = "2022-08-23"
 group = "tools"
 weight = 135
-tags = ["Quartz", "Notes"]
+tags = ["مشاريعي", "كوارتز", "الملاحظات"]
 images = ["https://notes.yshalsager.com/static/og-image.png"]
 +++
 

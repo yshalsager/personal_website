@@ -4,7 +4,7 @@ description = "رومات معدلة ومنافذ للريكفري ومساهم�
 date = "2014-01-01"
 group = "earlier"
 weight = 240
-tags = ["Android", "Development"]
+tags = ["مشاريعي", "أندرويد", "التطوير"]
 +++
 
 ## أبرز المزايا

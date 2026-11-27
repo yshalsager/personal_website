@@ -4,7 +4,7 @@ description = "بحث نصي عربي في SQLite FTS5، كإضافة أصلية
 date = "2026-06-07"
 group = "books"
 weight = 65
-tags = ["C", "SQLite", "Python", "Arabic"]
+tags = ["مشاريعي", "لغة سي", "إس كيو لايت", "بايثون", "اللغة العربية"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/sqlite-tokenizer-ar"]
 +++
 

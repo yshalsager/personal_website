@@ -4,7 +4,7 @@ description = "إضافة لتطبيق Raycast للبحث في آيات القر
 date = "2026-06-21"
 group = "islamic"
 weight = 120
-tags = ["Raycast", "TypeScript", "Quran"]
+tags = ["مشاريعي", "رايكاست", "تايب سكريبت", "القرآن الكريم"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/raycast-quran-search"]
 +++
 
