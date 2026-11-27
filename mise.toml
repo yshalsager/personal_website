@@ -1,4 +1,21 @@
+# Versions mirror .github/workflows/gh-pages.yml
 [tools]
-go = "1.26.5"
 hugo-extended = "0.146.5"
+go = "1.26.5"
 node = "24"
+
+[tasks.install]
+description = "Install PostCSS dependencies"
+run = "npm ci"
+sources = ["package.json", "package-lock.json"]
+outputs = ["node_modules/.package-lock.json"]
+
+[tasks.dev]
+description = "Run Hugo dev server with drafts"
+depends = ["install"]
+run = "hugo server --gc -D"
+
+[tasks.build]
+description = "Production build"
+depends = ["install"]
+run = "hugo --minify --gc --cleanDestinationDir --enableGitInfo"
