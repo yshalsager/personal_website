@@ -1,0 +1,56 @@
+{{- /* Projects index: one page, grouped by .Params.group in the order of the section's `groups` front matter. */}}
+{{- define "main" }}
+  {{- $pages := .RegularPages.ByWeight }}
+  {{- $groups := .Params.groups }}
+  {{- $ids := slice }}
+  {{- range $groups }}{{ $ids = $ids | append .id }}{{ end }}
+  {{- /* Never drop a project: anything with a missing or unknown group lands in a trailing section. */}}
+  {{- $ungrouped := where $pages "Params.group" "not in" $ids }}
+  {{- if $ungrouped }}
+    {{- $groups = $groups | append (dict "id" "other" "title" "…") }}
+  {{- end }}
+  <div class="hb-blog-main-container">
+    <div class="hb-blog-main">
+      <div class="hb-module mb-3">
+        <h1 class="h3">{{ .Title }}</h1>
+        <div class="hb-content">{{ .Content }}</div>
+        <nav class="d-flex flex-wrap gap-2" aria-label="{{ .Title }}">
+          {{- range $groups }}
+            <a class="btn btn-sm btn-outline-secondary" href="#{{ .id }}">{{ .title }}</a>
+          {{- end }}
+        </nav>
+      </div>
+      {{- range $g := $groups }}
+        {{- $items := cond (eq $g.id "other") $ungrouped (where $pages "Params.group" $g.id) }}
+        {{- with $items }}
+          <section class="hb-module mb-3" id="{{ $g.id }}">
+            <h2 class="h5 mb-2">{{ $g.title }}</h2>
+            <ul class="list-group list-group-flush">
+              {{- range . }}
+                <li class="list-group-item bg-transparent px-0">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <a class="fw-semibold" href="{{ .RelPermalink }}">{{ .Title }}</a>
+                    {{- with .Date }}{{ if not .IsZero }}
+                      <span class="small text-body-secondary ms-auto">{{ .Year }}</span>
+                    {{- end }}{{ end }}
+                  </div>
+                  {{- with .Description }}
+                    <div class="small text-body-secondary">{{ . }}</div>
+                  {{- end }}
+                  {{- with .GetTerms "tags" }}
+                    <div class="mt-1">
+                      {{- range . }}
+                        <a class="badge text-bg-light border fw-normal text-decoration-none me-1" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+                      {{- end }}
+                    </div>
+                  {{- end }}
+                </li>
+              {{- end }}
+            </ul>
+          </section>
+        {{- end }}
+      {{- end }}
+    </div>
+    {{ partial "hb/modules/blog/sidebar" . }}
+  </div>
+{{- end -}}
