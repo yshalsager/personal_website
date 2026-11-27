@@ -6,7 +6,7 @@ require github.com/hbstack/theme-cards v0.1.1
 
 require (
 	github.com/GoogleChrome/workbox v7.4.1+incompatible // indirect
-	github.com/KaTeX/KaTeX v0.17.0 // indirect
+	github.com/KaTeX/KaTeX v0.19.1 // indirect
 	github.com/desandro/masonry v4.2.2+incompatible // indirect
 	github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20800 // indirect
 	github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 // indirect
@@ -33,13 +33,9 @@ require (
 	github.com/hbstack/content-panel v0.10.2 // indirect
 	github.com/hbstack/docs v0.24.0 // indirect
 	github.com/hbstack/docs/modules/breadcrumb v0.1.10 // indirect
-	github.com/hbstack/docs/modules/content-panel v0.1.8 // indirect
 	github.com/hbstack/docs/modules/doc-nav v0.3.7 // indirect
 	github.com/hbstack/docs/modules/featured-image v0.2.8 // indirect
-	github.com/hbstack/docs/modules/giscus v0.1.11 // indirect
 	github.com/hbstack/docs/modules/heading-sign v0.1.9 // indirect
-	github.com/hbstack/docs/modules/social-share-buttons v0.1.0 // indirect
-	github.com/hbstack/docs/modules/toc-scrollspy v0.1.8 // indirect
 	github.com/hbstack/featured-image v0.2.2 // indirect
 	github.com/hbstack/footer v0.4.1 // indirect
 	github.com/hbstack/footer/modules/socials v0.3.0 // indirect
@@ -101,8 +97,10 @@ require (
 	github.com/hugomods/simple-icons v13.21.0+incompatible // indirect
 	github.com/hugomods/snackbar v0.1.2 // indirect
 	github.com/hugomods/workbox v0.1.0 // indirect
-	github.com/jakearchibald/idb v8.0.3+incompatible // indirect
+	github.com/jakearchibald/idb v8.0.4+incompatible // indirect
 	github.com/krisk/Fuse v7.0.0+incompatible // indirect
-	github.com/twbs/bootstrap v5.3.8+incompatible // indirect
-	github.com/twbs/icons v1.13.1 // indirect
+	github.com/twbs/bootstrap v5.3.9+incompatible // indirect
+	github.com/twbs/icons v1.13.2 // indirect
 )
+
+exclude github.com/krisk/Fuse v7.5.0+incompatible // 7.5.0 drops dist/, which hugomods/fuse-js mounts
