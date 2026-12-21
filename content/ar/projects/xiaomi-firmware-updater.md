@@ -2,7 +2,7 @@
 title = "محدّث البرامج الثابتة لهواتف شاومي"
 description = "أشهر مشاريعي: حزم البرامج الثابتة وأرشيف للرومات الرسمية لأجهزة شاومي."
 date = "2018-01-18"
-group = "earlier"
+group = "xiaomi"
 weight = 210
 tags = ["مشاريعي", "بايثون", "أندرويد", "شاومي"]
 images = ["https://opengraph.githubassets.com/1/XiaomiFirmwareUpdater/miui-updates-tracker"]

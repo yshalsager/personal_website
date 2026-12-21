@@ -7,6 +7,10 @@ authors = false
 reading_time = false
 first_section = false
 [[groups]]
+id = "xiaomi"
+title = "شاومي"
+
+[[groups]]
 id = "books"
 title = "الكتب والنصوص العربية"
 
@@ -35,4 +39,4 @@ id = "earlier"
 title = "مشاريع سابقة"
 +++
 
-أغلب مشاريعي مفتوحة المصدر ومتاحة على [GitHub](https://github.com/yshalsager). وهي مقسمة حسب الموضوع، مع المشاريع السابقة المتعلقة بأندرويد وشاومي في النهاية.
+أغلب مشاريعي مفتوحة المصدر ومتاحة على [GitHub](https://github.com/yshalsager). وهي مقسمة حسب الموضوع، مع المشاريع السابقة المتعلقة بأندرويد في النهاية.

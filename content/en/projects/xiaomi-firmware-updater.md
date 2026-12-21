@@ -2,7 +2,7 @@
 title = "Xiaomi Firmware Updater"
 description = "My best-known project: firmware packages and an archive of official ROMs for Xiaomi devices."
 date = "2018-01-18"
-group = "earlier"
+group = "xiaomi"
 weight = 210
 tags = ["Python", "Android", "Xiaomi"]
 images = ["https://opengraph.githubassets.com/1/XiaomiFirmwareUpdater/miui-updates-tracker"]
