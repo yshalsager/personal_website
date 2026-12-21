@@ -8,6 +8,8 @@ tags = ["Python", "Telegram", "Calibre"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/ebook-converter-bot"]
 +++
 
+**Used by 49k+ people, with 627k+ successful conversions** and about 1.7k monthly active users.
+
 ## Highlights
 
 - Converts from 62 input formats to 31 output formats, powered by Calibre, Pandoc, Anydoc, Boko and kfxgen.

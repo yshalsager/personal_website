@@ -8,6 +8,8 @@ tags = ["مشاريعي", "بايثون", "تيليجرام", "كاليبر"]
 images = ["https://opengraph.githubassets.com/1/yshalsager/ebook-converter-bot"]
 +++
 
+**يستخدمه أكثر من 49 ألف شخص، وأجرى أكثر من 627 ألف عملية تحويل ناجحة**، ويستخدمه نحو 1700 شخص شهريًا.
+
 ## أبرز المزايا
 
 - يحوّل من 62 صيغة إدخال إلى 31 صيغة إخراج، معتمدًا على Calibre وPandoc وAnydoc وBoko وkfxgen.

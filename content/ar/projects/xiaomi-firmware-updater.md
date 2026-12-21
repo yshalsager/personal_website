@@ -8,6 +8,8 @@ tags = ["مشاريعي", "بايثون", "أندرويد", "شاومي"]
 images = ["https://opengraph.githubassets.com/1/XiaomiFirmwareUpdater/miui-updates-tracker"]
 +++
 
+**أكثر من 2.3 مليون تحميل** لأكثر من 13 ألف ملف من البرامج الثابتة.
+
 ## أبرز المزايا
 
 - يوفر حزم البرامج الثابتة لمستخدمي الرومات المعدلة على هواتف شاومي، وكتبت عنه مواقع مثل [XDA](https://www.xda-developers.com/xiaomi-firmware-updater-tool-miui-roms/) و[4PDA](https://4pda.ru/2018/01/31/349457/) و[Android Community](https://androidcommunity.com/xiaomi-firmware-updater-provides-updated-firmware-for-most-xiaomi-devices-20180130/) و[PiunikaWeb](https://piunikaweb.com/2019/01/16/xiaomi-user-waiting-for-updates-this-new-site-will-help/) و[SourceForge](https://sourceforge.net/blog/projects-week-november-5-2018/).
