@@ -1,6 +1,6 @@
 +++
 title = "Calibre with KFX"
-description = "A Docker image for converting e-books with Calibre, including Amazon's KFX format."
+description = "A Docker image for converting e-books with Calibre, including Amazon's KFX format, with 11k+ pulls."
 date = "2023-07-03"
 group = "books"
 weight = 50

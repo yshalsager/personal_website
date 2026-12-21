@@ -1,6 +1,6 @@
 +++
 title = "Calibre مع دعم KFX"
-description = "صورة Docker لتحويل الكتب الإلكترونية باستخدام Calibre، بما في ذلك صيغة KFX الخاصة بأمازون."
+description = "صورة Docker لتحويل الكتب الإلكترونية باستخدام Calibre، بما في ذلك صيغة KFX الخاصة بأمازون، بأكثر من 11 ألف تنزيل."
 date = "2023-07-03"
 group = "books"
 weight = 50
