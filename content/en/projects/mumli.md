@@ -14,4 +14,4 @@ images = ["https://opengraph.githubassets.com/1/yshalsager/mumli"]
 - Live captions while you speak, transcription of audio files, and an offline dictation provider and voice-only keyboard.
 - Built on the [TinyASR](https://github.com/dkaraush/tinyasr) streaming model with Silero VAD.
 
-[Download](https://github.com/yshalsager/mumli/releases/latest) · [Source code](https://github.com/yshalsager/mumli)
+[Google Play](https://play.google.com/store/apps/details?id=com.yshalsager.mumli) · [Download APK](https://github.com/yshalsager/mumli/releases/latest) · [Source code](https://github.com/yshalsager/mumli)

@@ -14,4 +14,4 @@ images = ["https://opengraph.githubassets.com/1/yshalsager/mumli"]
 - نص مباشر أثناء الكلام، وتفريغ الملفات الصوتية، وخدمة إملاء ولوحة مفاتيح صوتية تعمل دون إنترنت.
 - مبني على نموذج [TinyASR](https://github.com/dkaraush/tinyasr) مع Silero VAD.
 
-[التحميل](https://github.com/yshalsager/mumli/releases/latest) · [الكود المصدري](https://github.com/yshalsager/mumli)
+[Google Play](https://play.google.com/store/apps/details?id=com.yshalsager.mumli) · [تحميل APK](https://github.com/yshalsager/mumli/releases/latest) · [الكود المصدري](https://github.com/yshalsager/mumli)
