@@ -12,6 +12,5 @@ images = ["https://opengraph.githubassets.com/1/yshalsager/boko-python"]
 
 - تحويل الكتب الإلكترونية (EPUB وKFX وAZW3 وMOBI وغيرها) وفحصها وتصديرها من بايثون.
 - منشور على PyPI باسم `boko-ebook`، ومبني على حزمة [Boko](https://github.com/zacharydenton/boko) المنشورة.
-- يُستخدم كأحد محركات KFX في [بوت تحويل الكتب الإلكترونية](../ebook-converter-bot/).
 
 [PyPI](https://pypi.org/project/boko-ebook/) · [الكود المصدري](https://github.com/yshalsager/boko-python)
