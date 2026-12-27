@@ -7,7 +7,7 @@ postDate = false
 readingTime = false
 +++
 
-Hi there! I'm Youssif (or better known as yshalsager on the internet), XiaomiFirmwareUpdater Project Lead Developer, XDA Recognized Developer, Self-taught Programmer, and writer at Loghat El-asr magazine.
+Hi there! I'm Youssif (or better known as yshalsager on the internet), XiaomiFirmwareUpdater Project Lead Developer, XDA Recognized Developer, Self-taught Programmer, and former writer at Loghat El-asr magazine.
 
 I've been coding in Python since 2018, mostly for web scraping, automation, chat bots, and building other cool [projects](/en/projects) (most of them are open-source and available on GitHub).
 
