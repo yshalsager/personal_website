@@ -17,4 +17,4 @@ images = ["https://opengraph.githubassets.com/1/XiaomiFirmwareUpdater/miui-updat
 - [بوت مهووسي شاومي](https://github.com/XiaomiFirmwareUpdater/xiaomi_uranus_chatbot): وصول سريع للشروحات والأدوات والريكفري والبرامج الثابتة على تيليجرام ودسكورد.
 - [متتبع تراخيص أجهزة شاومي](https://github.com/XiaomiFirmwareUpdater/xiaomi_certification_tracker): كاشطات ويب تجمع معلومات تراخيص أجهزة شاومي القادمة من TENAA وFCC وBIS وTÜV SÜD وغيرها.
 
-[الموقع](https://xiaomifirmwareupdater.com/) · [حساب المشروع على GitHub](https://github.com/XiaomiFirmwareUpdater)
+[الموقع](https://xmfirmwareupdater.com/) · [حساب المشروع على GitHub](https://github.com/XiaomiFirmwareUpdater)

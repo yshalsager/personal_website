@@ -17,4 +17,4 @@ images = ["https://opengraph.githubassets.com/1/XiaomiFirmwareUpdater/miui-updat
 - [Xiaomi Geeks Chat Bot](https://github.com/XiaomiFirmwareUpdater/xiaomi_uranus_chatbot): quick access to guides, tools, recoveries, and firmware on Telegram and Discord.
 - [Xiaomi Certification Tracker](https://github.com/XiaomiFirmwareUpdater/xiaomi_certification_tracker): scrapers that gather certification info for upcoming Xiaomi products from TENAA, FCC, BIS, TÜV SÜD, and others.
 
-[Website](https://xiaomifirmwareupdater.com/) · [GitHub organization](https://github.com/XiaomiFirmwareUpdater)
+[Website](https://xmfirmwareupdater.com/) · [GitHub organization](https://github.com/XiaomiFirmwareUpdater)
